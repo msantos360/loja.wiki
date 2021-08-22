@@ -11,5 +11,5 @@ docker run --name loja -d -p 3306:3306 --network nome_da_sua_rede -e MYSQL_ROOT_
 docker run --name loja -d -p 3306:3306 --network nome_da_sua_rede -e MYSQL_ROOT_PASSWORD=senha -v seu_diretorio_aqui:/var/lib/mysql mysql:5.6
 
 ## Client para se conectar ao server do MySql
-Em um novo terminal utilize o seguinte comando:
+Em um novo terminal utilize o seguinte comando:<br>
 docker run --name cli-mysql -it --network nome_da_sua_rede --rm mysql mysql -hloja -uroot -p
