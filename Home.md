@@ -1,9 +1,5 @@
 # Container docker com imagem do MySql e Redis
 
-## Instale o Docker em seu sistema operacional
-Para Linux : https://docs.docker.com/engine/install/ubuntu/ <br>
-Para Windows: https://docs.docker.com/desktop/windows/install/
-
 ## ------------------------MYSQL------------------------
 ### Server MySql:
 docker run --name loja -d -p 3306:3306 -e MYSQL_ROOT_PASSWORD=1234 -v seu_diretorio_aqui:/var/lib/mysql mysql:5.6
