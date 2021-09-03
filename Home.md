@@ -2,7 +2,7 @@
 
 ## ------------------------MYSQL------------------------
 ### Server MySql:
-docker run --name loja -d -p 3306:3306 -e MYSQL_ROOT_PASSWORD=1234 -v seu_diretorio_aqui:/var/lib/mysql mysql:5.6
+docker run --name loja -d -p 3306:3306 -e MYSQL_ROOT_PASSWORD=1234 mysql:5.6
 
 ### Client MySql
 docker run --name cli-mysql -it --rm mysql mysql -hloja -uroot -p
