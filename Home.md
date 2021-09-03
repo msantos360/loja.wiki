@@ -1,4 +1,4 @@
-# Criando um container docker com uma imagem do MySql e Redis
+# Container docker com imagem do MySql e Redis
 
 ## Instale o Docker em seu sistema operacional
 Para Linux : https://docs.docker.com/engine/install/ubuntu/ <br>
