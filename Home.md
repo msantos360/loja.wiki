@@ -10,7 +10,7 @@ docker run --name loja -d -p 3306:3306 -e MYSQL_ROOT_PASSWORD=1234 -v seu_direto
 
 ## Client MySql
 Em um novo terminal utilize o seguinte comando:<br>
-docker run --name cli-mysql -it --rm mysql mysql -hloja -uroot -p
+docker run --name cli-mysql -p 6379:6379 -it --rm mysql mysql -hloja -uroot -p
 
 ------------------------REDIS------------------------
 ## Server Redis
