@@ -4,16 +4,16 @@
 Para Linux : https://docs.docker.com/engine/install/ubuntu/ <br>
 Para Windows: https://docs.docker.com/desktop/windows/install/
 
-------------------------MYSQL------------------------
-## Server MySql:
+##------------------------MYSQL------------------------
+### Server MySql:
 docker run --name loja -d -p 3306:3306 -e MYSQL_ROOT_PASSWORD=1234 -v seu_diretorio_aqui:/var/lib/mysql mysql:5.6
 
 ## Client MySql
 docker run --name cli-mysql -it --rm mysql mysql -hloja -uroot -p
 
-------------------------REDIS------------------------
-## Server Redis
+##------------------------REDIS------------------------
+### Server Redis
 docker run --name loja-redis -d -p 6379:6379 redis:6.2.5
 
-## Client Redis
+### Client Redis
 docker run -it --rm redis redis-cli -h loja-redis
