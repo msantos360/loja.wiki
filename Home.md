@@ -9,7 +9,6 @@ Para Windows: https://docs.docker.com/desktop/windows/install/
 docker run --name loja -d -p 3306:3306 -e MYSQL_ROOT_PASSWORD=1234 -v seu_diretorio_aqui:/var/lib/mysql mysql:5.6
 
 ## Client MySql
-Em um novo terminal utilize o seguinte comando:<br>
 docker run --name cli-mysql -it --rm mysql mysql -hloja -uroot -p
 
 ------------------------REDIS------------------------
