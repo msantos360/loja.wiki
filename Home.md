@@ -9,7 +9,7 @@ docker run --name cli-mysql -it --rm mysql mysql -hloja -uroot -p
 
 ## ------------------------REDIS------------------------
 ### Server Redis
-docker run --name loja-redis -d -p 6379:6379 redis:6.2.5
+docker run --name loja-redis -d redis:6.2.5
 
 ### Client Redis
 docker run -it --rm redis redis-cli -h loja-redis
