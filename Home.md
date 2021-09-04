@@ -1,12 +1,3 @@
-# Container docker com imagem do MySql e Redis
+# Para inicializar a infra do projeto
 
-## ------------------------MYSQL------------------------
-### Server MySql:
-docker run --name loja -d -p 3306:3306 -e MYSQL_ROOT_PASSWORD=1234 mysql:5.6
-
-### Client MySql
-docker run --name cli-mysql -it --rm mysql mysql -hloja -uroot -p
-
-## ------------------------REDIS------------------------
-### Server Redis
-docker run --name loja-redis -d redis:6.2.5
+Basta abrir o terminal na pasta do projeto, dar um **docker-compose up** para start dos container Mysql e Redis
